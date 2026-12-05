@@ -10,13 +10,16 @@
         helper = osxkeychain
 [alias]
         co = checkout
-        count   = !git shortlog -sn
+        count = !git shortlog -sn
+        cfg = config --list
         ci = commit
         st = status -sb
         br = branch
         hist = log --pretty=format:\"%h %ad | %s%d [%an]\" --graph --date=short
         type = cat-file -t
         dump = cat-file -p
+        uncommit = reset --soft HEAD^
+        unstage = reset HEAD --
 [color]
         diff = auto
         status = auto
